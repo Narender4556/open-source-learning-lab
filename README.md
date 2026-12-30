@@ -15,3 +15,8 @@ This repository is created to practice open-source contributions and learn Git a
 - Understand open-source projects.
 - Practice issues and pull requests.
 - Make meaningful contributions.
+## Contribution
+
+Contributions are welcome!
+
+Please read the contribution guidelines before submitting changes.
